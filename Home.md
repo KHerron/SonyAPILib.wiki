@@ -4,7 +4,7 @@
 
 This C# API provides 4 stages of Methods and Properties used to Discover, Register and Control Sony Smart devices equipped with a LAN or WiFi port and has the IRCC UPnP service installed.
 
-[**SonyAPILib Stages:**]
+**[[SonyAPILib Stages:|SonyAPILib-Stages]]**  
 1 Discovery  
 2 Registration  
 3 Initialization  
