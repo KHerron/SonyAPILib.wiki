@@ -14,7 +14,7 @@ The list **fDev** above will contain all the Sony devices found on the LAN.
 To determine how many devices were discovered by the API, use the Count() method on the list.
 For example: `int x = fDev.Count()`
 
-To extract a device from the list just specify the array element.
+To extract a device from the list just specify the array element.  
 **REMEMBER** Arrays start at 0(Zero) not 1! So if the list only has 1 device, then the array is only 0. If the list contains 2 or more devices, then the array is 0, 1, 2, 3, ....
 
-To reteive the first device in the list For example: `SonyAPI_Lib.SonyDevice myDevice = fDev[0]`
+To reteive the first device in the list for example: `SonyAPI_Lib.SonyDevice myDevice = fDev[0]`
