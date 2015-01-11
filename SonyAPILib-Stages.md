@@ -51,4 +51,5 @@ For more information see: SonyDevice Class
 ### Registration - Stage 3
 Registers the controlling device (Computer, Phone, Tablet) with the Sony device to control.
 
-All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send commands to the device. UPnP Services do NOT require the controlling device to be registered. However, if a registration process is not completed, other certain functions and features will not be available. This API is written with the conception that a Registration Process will be used, otherwise the API may have undesirable results, errors or possible cause a application crash. (Please report any bugs or issues on this site at - 
+All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send commands to the device. UPnP Services do NOT require the controlling device to be registered. However, if a registration process is not completed, other certain functions and features will not be available. This API is written with the conception that a Registration Process will be used, otherwise the API may have undesirable results, errors or possibly cause a application crash. (Please report any bugs or issues here [Issues](https://github.com/KHerron/SonyAPILib/issues)).
+
