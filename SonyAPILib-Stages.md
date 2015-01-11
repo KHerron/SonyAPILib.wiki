@@ -57,7 +57,9 @@ All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send com
 
 Depending on the Generation of the device will determine the correct Registration process to follow. For example, Generation 1 devices will automatically display a confirmation screen on the device(TV) that the user must confirm to complete the registration. Generation 2 devices have to be put in to "Registration Mode" before a registration attempt is made. Generation 3 devices will display a PIN Code on the screen that has to be confirmed with the device before registration is able to be completed. So regardless of the device's generation, user interaction at the Sony device is required to complete the registration process.  
 
-**NOTE:** Before running the registration process, make sure the device has been Initialized!
+**NOTE:** Before running the registration process, make sure the device has been Initialized!  
+
+**NOTE:** If registration returns true, this method does NOT have to be ran again on the same machine. If you wish to run the application on another computer or machine, it will have to complete the registration process at least ONCE!  
 
 For Generations 1 and 2 devices, use this example:  
 `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
@@ -77,3 +79,23 @@ For Generation 3 devices, this requires an additional step. Use this example:
 `   registration = myDevice.sendAuth(pin);`  
 `}`  
 `if(registration==true) { // Do whatever; }`
+
+For more information see: Sony Device Registration
+
+### Remote Control - Stage 4
+Sends Remote Control commands to the device.
+
+All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send commands to devices. During the Initialization process, the SonyDevice's Command list was populated. These are accessible by using the following method: `myDevice.Commands`. Each command consist of a Name:Value pair. However, the device only needs the Value to execute. For Example, the Volume Up command value is `AAAAAQAAAAEAAAASAw==`. This is what needs to be sent to the device.
+
+To retrieve the Command value string, use this example:  
+`string irccCmd = myDevice.getIRCCcommandString("VolumeUp");`
+
+Then to send this value to the device, use this example:  
+`string results = selDev.send_ircc(irccCmd);`  
+
+A shorter way to accomplish this is to use this example:  
+`string results = myDevice.send_ircc(myDevice.getIRCCcommandString("VolumeUp"));`
+
+**NOTE:** The string results will contain any information returned by the device.
+
+For more information see: Sony Device getIRCCcommandString() or send_ircc().  
