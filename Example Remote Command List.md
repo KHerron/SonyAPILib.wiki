@@ -85,8 +85,6 @@ This is an example from a Generation 1 Bravia TV.
   `<command name="OneTouchView" type="ircc" value="AAAAAgAAABoAAABlAw==" /> `  
   `<command name="OneTouchRec" type="ircc" value="AAAAAgAAABoAAABiAw==" /> `  
   `<command name="OneTouchRecStop" type="ircc" value="AAAAAgAAABoAAABjAw==" /> `  
-  `<command name="MuteOn" type="url" value="http://192.168.0.15:80/cers/command/MuteOn" /> `  
-  `<command name="MuteOff" type="url" value="http://192.168.0.15:80/cers/command/MuteOff" /> `  
   `</remoteCommandList>`  
 
 This is Example JSON Command List from a Bravia TV.
