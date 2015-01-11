@@ -32,7 +32,7 @@ For more information see: API Class
 ### Initialization - Stage 2
 Initializes a new Sony Device Class Object.  
   
-This Stage is used to retrieve any UNKNOWN information required to connect and communicate with the selected device. The Initialization process can be achieved by providing ONLY 2 Device Properties. This information can be manually entered or can be retrieved from a database or text file as explained above in Stage 1. This provides the application a way to reuse devices WITHOUT having to run the SonyDiscover() method. However, even if the SonyDiscover() method was used, the device should still be initialized.
+This Stage is used to retrieve any UNKNOWN information required to connect and communicate with the selected device. The Initialization process can be achieved by providing ONLY 2 Device Properties (Name and IP Address). This information can be manually entered or can be retrieved from a database or text file as explained above in Stage 1. This provides the application a way to reuse devices WITHOUT having to run the SonyDiscover() method. However, even if the SonyDiscover() method was used, the device should still be initialized.
 
 To Initialize a device found using SonyDiscover() use this example:  
 `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
@@ -46,6 +46,8 @@ To Initialize a device previously found using SonyDiscover(), but saved to a dat
 `myDevice.Device_IP_Address = saved_IP_Address;`  
 `myDevice.initialize();`  
 
+**NOTE:** When using the above method, the Name property must exactly match with what the Device returns!
+
 For more information see: SonyDevice Class
 
 ### Registration - Stage 3
@@ -55,3 +57,23 @@ All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send com
 
 Depending on the Generation of the device will determine the correct Registration process to follow. For example, Generation 1 devices will automatically display a confirmation screen on the device(TV) that the user must confirm to complete the registration. Generation 2 devices have to be put in to "Registration Mode" before a registration attempt is made. Generation 3 devices will display a PIN Code on the screen that has to be confirmed with the device before registration is able to be completed. So regardless of the device's generation, user interaction at the Sony device is required to complete the registration process.  
 
+**NOTE:** Before running the registration process, make sure the device has been Initialized!
+
+For Generations 1 and 2 devices, use this example:  
+`List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
+`SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
+`myDevice.initialize(fDev[0]);`  
+`bool registration = myDevice.register();`  
+`if(registration==true) { // Do whatever; }`  
+
+For Generation 3 devices, this requires an additional step. Use this example:   
+`List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
+`SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
+`myDevice.initialize(fDev[0]);`  
+`bool registration = myDevice.register();`  
+`if(myDevice.Generation == 3)`  
+`{`  
+`   string pin = Console.ReadLine(); // Allow user to enter PIN Code. Could be a Form in a Forms App`  
+`   registration = myDevice.sendAuth(pin);`  
+`}`  
+`if(registration==true) { // Do whatever; }`
