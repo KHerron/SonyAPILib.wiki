@@ -6,6 +6,7 @@ Some stages require that other stages be completed before the next one will work
 
 ### Discovery - Stage 1  
 This is the initial stage of the API.  
+  
 This stage is used to send a UPnP broadcast across the LAN for devices loaded with the Sony IRCC service and listens for any return responses. If a device responds, a new SonyDevice is created containing certain information obtained from the device and the controlling device. Each SonyDevice found is then added to a list that is returned. 
 
 For example: `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
@@ -17,4 +18,28 @@ For example: `int x = fDev.Count()`
 To extract a device from the list just specify the array element.  
 **REMEMBER** Arrays start at 0(Zero) not 1! So if the list only has 1 device, then the array is only 0. If the list contains 2 or more devices, then the array is 0, 1, 2, 3, ....
 
-To reteive the first device in the list for example: `SonyAPI_Lib.SonyDevice myDevice = fDev[0]`
+To retrieve the first device in the list use this example: `SonyAPI_Lib.SonyDevice myDevice = fDev[0]` or change the array to the item you wish.
+
+Now you can Save the device's information in a database or text file or whatever medium your application uses. Saving the Device's Friendly Name and IP Address is all that is required to Initialize the device WITHOUT having to use SonyDiscovery() method every time you execute the application.
+
+For Example:  
+     `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
+     `SonyAPI_Lib.SonyDevice myDevice = fDev[0];`  
+     `string sql = "INSERT INTO Devices set Name = myDevice.Name, IP = myDevice.Device_IP_Address";`  
+
+### Initialization - Stage 2
+Initializes a new Sony Device Class Object.  
+  
+This Stage is used to retrieve any UNKNOWN information required to connect and communicate with the selected device. The Initialization process can be achieved by providing ONLY 2 Device Properties. This information can be manually entered or can be retrieved from a database or text file as explained above in Stage 1. This provides the application a way to reuse devices WITHOUT having to run the SonyDiscover() method. However, even if the SonyDiscover() method was used, the device should still be initialized.
+
+To Initialize a device found using SonyDiscover() use this example:  
+`List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
+`SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
+`myDevice.initialize(fDev[0]);`  
+
+To Initialize a device previously found using SonyDiscover(), but saved to a database or text file use this example:  
+`List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
+`SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
+`myDevice.Name = saved_Name;`  
+`myDevice.Device_IP_Address = saved_IP_Address;`  
+`myDevice.initialize();`  
