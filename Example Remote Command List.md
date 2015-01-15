@@ -1,5 +1,3 @@
-# Example IRCC XML file
-
 This is an example from a Generation 1 Bravia TV.
 
 `<?xml version="1.0" ?> `  
