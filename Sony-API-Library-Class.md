@@ -29,26 +29,6 @@ Then create a new instance of the API Library.
 For Example:  
 `SonyAPI_Lib mySonyLib = new SonyAPI_Lib();`  
   
-### LOG Object  
-The SonyAPI_Lib has it's own basic logging system.  
-This can be implemented in to your own program by setting the LOG object properties.  
-The **SonyAPI_Lib.LOG** object contains 4 properties.  
-These are:  
-**enableLogging** - Set to True or False to turn Logging On or Off.  
-For Example:  
-`mySonyLib.LOG.enableLogging = true`. (Default is set to FALSE).  
-
-**enableLogginglev** - Set the level of logging. "Basic" only logs minimal information where "All" logs all information.  
-For Example:  
-`mySonyLib.LOG.enableLogginglev = "All"`. (Default is set to "Basic").  
-
-**loggingPath** - Sets the location to save the Logging file.  
-For Example:  
-`mySonyLib.LOG.loggingPath = "c:\tempfolder"` (Default is set to "C:\ProgramData\Sony").  
-
-**loggingName** - Sets the Log File Name to Use.  
-For Example:  
-`mySonyLib.LOG.loggingName = "MySonyLoggingFile.txt"` (Default is set to "SonyAPILib_LOG.txt").  
  
 ***
 ### API Object  
