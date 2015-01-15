@@ -34,7 +34,7 @@ Initializes a new Sony Device Class Object.
   
 This Stage is used to retrieve any UNKNOWN information required to connect and communicate with the selected device. The Initialization process can be achieved by providing ONLY 2 Device Properties (Name and IP Address). This information can be manually entered or can be retrieved from a database or text file as explained above in Stage 1. This provides the application a way to reuse devices WITHOUT having to run the SonyDiscover() method. However, even if the SonyDiscover() method was used, the device should still be initialized.
 
-To Initialize a device found using SonyDiscover() use this example:  
+To Initialize the first device found using SonyDiscover() use this example:  
 `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
 `SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
 `myDevice.initialize(fDev[0]);`  
