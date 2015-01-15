@@ -1,0 +1,1 @@
+This clas contains the methods and Properties used in the API Logging system.
