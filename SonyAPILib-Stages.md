@@ -52,11 +52,23 @@ To Initialize a device previously found using SonyDiscover(), but saved to a dat
 For more information see: SonyDevice Class
 
 ### Registration - Stage 3
-Registers the controlling device (Computer, Phone, Tablet) with the Sony device to control.
+Registers the controlling device (Computer, Phone, Tablet) with the Sony device to be controled.
 
-All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send commands to the device. UPnP Services do NOT require the controlling device to be registered. However, if a registration process is not completed, other certain functions and features will not be available. This API is written with the conception that a Registration Process will be used, otherwise the API may have undesirable results, errors or possibly cause a application crash. (Please report any bugs or issues here [Issues](https://github.com/KHerron/SonyAPILib/issues)).
+All Generations of Sony devices use the IRCC UPnP service (By: Sony) to send commands to the device. UPnP Services do NOT require the controlling device to be registered. However, if a registration process is not completed, other certain functions and features may not be available. This API is written with the conception that a Registration Process will be used, otherwise the API may have undesirable results, errors or possibly cause a application crash. (Please report any bugs or issues here [Issues](https://github.com/KHerron/SonyAPILib/issues)).
 
 Depending on the Generation of the device will determine the correct Registration process to follow. For example, Generation 1 devices will automatically display a confirmation screen on the device(TV) that the user must confirm to complete the registration. Generation 2 devices have to be put in to "Registration Mode" before a registration attempt is made. Generation 3 devices will display a PIN Code on the screen that has to be confirmed with the device before registration is able to be completed. So regardless of the device's generation, user interaction at the Sony device is required to complete the registration process.  
+
+The registration Process uses a Server Name to register with the device. For example, TVSideview uses your Computer's name along with their name like this: `Your_Computer_Name(TVSideView)`. This API will automatically use the name: `Your_Computer_Name(SonyAPILib)`. To use a different name or the name of your application, set the devices Server_Name before Initializing the device and registering it. Also, once registered with this name, you will need to set it every time you initialize the device with the same name!  
+
+For Example:  
+`saved_Name = getinfofromfile('device_name');`  
+`saved_IP_Address = getinfofromfile('device_ip');`  
+`MyServer_Name = "The_Name_of_my_application"`
+`SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
+`myDevice.Name = saved_Name;`  
+`myDevice.Device_IP_Address = saved_IP_Address;`  
+'myDevice.Server_Name = MyServer_Name;
+`myDevice.initialize();`  
 
 **NOTE:** Before running the registration process, make sure the device has been Initialized!  
 
