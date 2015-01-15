@@ -7,7 +7,7 @@ Some stages require that other stages be completed before the next one will work
 ### Discovery - Stage 1  
 This is the initial stage of the API.  
   
-This stage is used to send a UPnP broadcast across the LAN for devices loaded with the Sony IRCC service and listens for any return responses. If a device responds, a new SonyDevice is created containing certain information obtained from the device and the controlling device. Each SonyDevice found is then added to a list that is returned. 
+This stage is used to send a UPnP broadcast across the LAN for devices loaded with the Sony IRCC service and listens for any return responses. If a device responds, a new SonyDevice is created containing certain information obtained from the device. Each SonyDevice found is then added to a list that is returned. 
 
 For example: `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
 The list **fDev** above will contain all the Sony devices found on the LAN.
