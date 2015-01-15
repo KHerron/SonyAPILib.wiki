@@ -1,1 +1,1 @@
-This clas contains the methods and Properties used in the API Logging system.
+This class contains the methods and Properties used in the API Logging system.
