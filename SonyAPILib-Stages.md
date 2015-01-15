@@ -63,7 +63,7 @@ The registration Process uses a Server Name to register with the device. For exa
 For Example:  
 `saved_Name = getinfofromfile('device_name');`  
 `saved_IP_Address = getinfofromfile('device_ip');`  
-`MyServer_Name = "The_Name_of_my_application"`
+`MyServer_Name = "The_Name_of_my_application"`  
 `SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
 `myDevice.Name = saved_Name;`  
 `myDevice.Device_IP_Address = saved_IP_Address;`  
