@@ -67,7 +67,7 @@ For Example:
 `SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
 `myDevice.Name = saved_Name;`  
 `myDevice.Device_IP_Address = saved_IP_Address;`  
-'myDevice.Server_Name = MyServer_Name;`  
+`myDevice.Server_Name = MyServer_Name;`  
 `myDevice.initialize();`  
 
 **NOTE:** Before running the registration process, make sure the device has been Initialized!  
