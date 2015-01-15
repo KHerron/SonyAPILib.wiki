@@ -40,7 +40,8 @@ To Initialize the first device found using SonyDiscover() use this example:
 `myDevice.initialize(fDev[0]);`  
 
 To Initialize a device previously found using SonyDiscover(), but saved to a database or text file use this example:  
-`List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
+`saved_Name = getinfofromfile('device_name');` 
+`saved_IP_Address = getinfofromfile('device_ip');` 
 `SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
 `myDevice.Name = saved_Name;`  
 `myDevice.Device_IP_Address = saved_IP_Address;`  
