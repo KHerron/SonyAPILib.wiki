@@ -16,7 +16,7 @@ This is the Main class of the API.
 ***
 
 **Classes**  
-[LOG|.LOG Class] - `Gets or Sets API Logging information. `  
+[[LOG|.LOG Class]] - `Gets or Sets API Logging information. `  
 API - `Gets or Sets the API Information.`  
 SonyDevice - `Gets or Sets the current Device. `  
 mySony - `Gets or Sets ALL UPnP services discovered on the LAN.`  
