@@ -15,11 +15,11 @@ This is the Main class of the API.
 
 ***
 
-**Classes**  
-[[LOG|.LOG Class]] - `Gets or Sets API Logging information. `  
-API - `Gets or Sets the API Information.`  
-SonyDevice - `Gets or Sets the current Device. `  
-mySony - `Gets or Sets ALL UPnP services discovered on the LAN.`  
+**Partial Classes**  
+[[LOG|.LOG Class]] - `Log Class used for API Logging information. `  
+API - `API Class used for Device Discovery.`  
+SonyDevice - `Sony Device Class contains all properties and methods associated with the device. `  
+mySony - `Class that contains ALL UPnP services discovered on the LAN.`  
 
 ***
 
