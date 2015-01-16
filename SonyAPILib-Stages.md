@@ -109,6 +109,6 @@ Then to send this value to the device, use this example:
 A shorter way to accomplish this is to use this example:  
 `string results = myDevice.send_ircc(myDevice.getIRCCcommandString("VolumeUp"));`
 
-**NOTE:** The string results will contain any information returned by the device.
+**NOTE:** The string `results` will contain any information returned by the device.
 
 For more information see: Sony Device getIRCCcommandString() or send_ircc().  
