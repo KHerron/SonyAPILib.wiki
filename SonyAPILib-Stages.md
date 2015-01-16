@@ -27,7 +27,7 @@ For Example:
      `SonyAPI_Lib.SonyDevice myDevice = fDev[0];`  
      `string sql = "INSERT INTO Devices set Name = myDevice.Name, IP = myDevice.Device_IP_Address";`  
 
-For more information see: API Class
+For more information see: [[API Class|.API Class]]
 
 ### Initialization - Stage 2
 Initializes a new Sony Device Class Object.  
