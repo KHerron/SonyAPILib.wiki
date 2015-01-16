@@ -18,7 +18,7 @@ This is the Main class of the API.
 ### **Partial Classes**  
 [[API|.API Class]] - `API Class used for Device Discovery.`  
 [[LOG|.LOG Class]] - `Log Class used for API Logging information. `  
-SonyDevice - `Sony Device Class contains all properties and methods associated with the device. `  
+[[SonyDevice|.SonyDevice Class]] - `Sony Device Class contains all properties and methods associated with the device. `  
 mySony - `Class that contains ALL UPnP services discovered on the LAN.`  
 
 ***
