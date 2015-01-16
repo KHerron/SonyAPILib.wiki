@@ -25,6 +25,7 @@ mySony - `Class that contains ALL UPnP services discovered on the LAN.`
 
 ### **Constructors**  
 Be sure to add a reference to the SonyAPILib.dll, and then add `using SonyAPILib;` to your applications program.cs file.  
+
 Then create a new instance of the API Library like this:    
 `SonyAPI_Lib mySonyLib = new SonyAPI_Lib();`  
   
