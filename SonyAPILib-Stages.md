@@ -81,7 +81,7 @@ For Generations 1 and 2 devices, use this example:
 `bool registration = myDevice.register();`  
 `if(registration==true) { // Do whatever; }`  
 
-For Generation 3 devices, this requires an additional step. Use this example:   
+For Generation 1, 2 & 3 devices, this requires an additional step. Use this example:   
 `List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);`  
 `SonyAPI_Lib.SonyDevice myDevice = new SonyAPI_Lib.SonyDevice();`  
 `myDevice.initialize(fDev[0]);`  
