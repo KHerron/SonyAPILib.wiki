@@ -49,7 +49,7 @@ To Initialize a device previously found using SonyDiscover(), but saved to a dat
 
 **NOTE:** When using the above method, the Name property must exactly match with what the Device returns!
 
-For more information see: SonyDevice Class
+For more information see: [[SonyDevice Class|.SonyDevice Class]]  
 
 ### Registration - Stage 3
 Registers the controlling device (Computer, Phone, Tablet) with the Sony device to be controled.
@@ -93,7 +93,7 @@ For Generation 1, 2 & 3 devices, this requires an additional step. Use this exam
 `}`  
 `if(registration==true) { // Do whatever; }`
 
-For more information see: Sony Device Registration
+For more information see: [[Sony Device Registration|.SonyDevice Class]]  
 
 ### Remote Control - Stage 4
 Sends Remote Control commands to the device.
@@ -111,4 +111,4 @@ A shorter way to accomplish this is to use this example:
 
 **NOTE:** The string `results` will contain any information returned by the device.
 
-For more information see: Sony Device getIRCCcommandString() or send_ircc().  
+For more information see: [[Sony Device getIRCCcommandString() or send_ircc()|.SonyDevice Class]].  
