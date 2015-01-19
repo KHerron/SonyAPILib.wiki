@@ -104,7 +104,7 @@ To retrieve the Command value string, use this example:
 `string irccCmd = myDevice.getIRCCcommandString("VolumeUp");`
 
 Then to send this value to the device, use this example:  
-`string results = selDev.send_ircc(irccCmd);`  
+`string results = myDevice.send_ircc(irccCmd);`  
 
 A shorter way to accomplish this is to use this example:  
 `string results = myDevice.send_ircc(myDevice.getIRCCcommandString("VolumeUp"));`
