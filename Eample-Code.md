@@ -3,118 +3,118 @@ SonyAPILib Examples:
 ---
 Console Application Example
 
+For complete example text, [[see project code pages|Code]].
+
 ===
-    `       using System;  
-            using System.Collections.Generic;  
-            using System.Linq;  
-            using System.Text;  
-            using System.Threading.Tasks;  
-            using SonyAPILib;  
+    `using System;  
+     using System.Collections.Generic;  
+     using System.Linq;  
+     using System.Text;  
+     using System.Threading.Tasks;  
+     using SonyAPILib;  
 
-            // SonyAPILib.dll library written by Kirk Herron.  
-            // This Example explains how to use the SonyAPILib in your own applications.  
-            // This API connects to Sony Smart Devices(TV, Blue Ray, Tuners) via LAN or Wifi connection.  
-            // Provides a method to send IRCC Remote control commands throught the LAN connection and remotely control the device.  
-            // Retrives the devices Remote Command list for your own use or needs.  
-            // Uses UPnP Protocols for device discovery and future advanced features.  
-
-            namespace SmartRemote_CS  
-            {  
-                 class Program  
-                 {     
-                      [STAThread]  
-                      static void Main(string[] args)  
-                      {  
-                      Console.WriteLine("SonyAPILib v5.0 by: Kirk Herron");  
-                      Console.WriteLine("Starting Console Example Program");  
-                      Console.WriteLine("================================");  
+     // SonyAPILib.dll library written by Kirk Herron.
+     // This Example explains how to use the SonyAPILib in your own applications.
+     // This API connects to Sony Smart Devices(TV, Blue Ray, Tuners) via LAN or Wifi connection.
+     // Provides a method to send IRCC Remote control commands throught the LAN connection and  
+        remotely control the device.
+     // Retrives the devices Remote Command list for your own use or needs.
+     // Uses UPnP Protocols for device discovery and future advanced features.
+     
+     namespace SmartRemote_CS  
+     {  
+          class Program  
+          {     
+               [STAThread]  
+               static void Main(string[] args)  
+               {  
+               Console.WriteLine("SonyAPILib v5.0 by: Kirk Herron");  
+               Console.WriteLine("Starting Console Example Program");  
+               Console.WriteLine("================================");  
             
-                      // 1st create new instance of the SonyAPILib  
-                      // This Class will be used to Discover Sony Devices on the LAN.  
-                      SonyAPI_Lib mySonyLib = new SonyAPI_Lib();  
+       // 1st create new instance of the SonyAPILib  
+       // This Class will be used to Discover Sony Devices on the LAN.  
+               SonyAPI_Lib mySonyLib = new SonyAPI_Lib();  
            
-                      // Next Set the API logging information.  
-                      // Enable Logging: default is set to FALSE.  
-                      mySonyLib.LOG.enableLogging = true;  
+       // Next Set the API logging information.  
+       // Enable Logging: default is set to FALSE.  
+               mySonyLib.LOG.enableLogging = true;  
           
-                      // Set Logging Level.   
-                      // Set to "Basic" to Log Minimum information  
-                      // Set to "All" for all Logging information  
-                      // Default is set to "Basic"  
-                      mySonyLib.LOG.enableLogginglev = "All";  
+       // Set Logging Level.   
+       // Set to "Basic" to Log Minimum information  
+       // Set to "All" for all Logging information  
+       // Default is set to "Basic"  
+               mySonyLib.LOG.enableLogginglev = "All";  
 
-                      // Set where the logging file will be saved.  
-                      // Folder will be created if it does not exist!  
-                      // Default is set to C:\ProgramData\Sony  
-                      mySonyLib.LOG.loggingPath = null;  
+       // Set where the logging file will be saved.  
+       // Folder will be created if it does not exist!  
+       // Default is set to C:\ProgramData\Sony  
+               mySonyLib.LOG.loggingPath = null;  
 
-                      // Set the name of the Logging file.  
-                      // Default is set to SonyAPILib_LOG.txt  
-                      mySonyLib.LOG.loggingName = "SonyAPILib_LOG.txt";  
+       // Set the name of the Logging file.  
+       // Default is set to SonyAPILib_LOG.txt  
+               mySonyLib.LOG.loggingName = "SonyAPILib_LOG.txt";  
 
-                      // Clears the existing log file and starts a new one  
-                      // enter a new name as the Param, and log file will be copied to new name before it is cleared.  
-                      // Example: mySonyLib.LOG.clearlog("Old_Sony_Log_File.txt");  
-                      mySonyLib.LOG.clearLog(null);  
+       // Clears the existing log file and starts a new one  
+       // enter a new name as the Param, and log file will be copied to new name before it is cleared.  
+       // Example: mySonyLib.LOG.clearlog("Old_Sony_Log_File.txt");  
+               mySonyLib.LOG.clearLog(null);  
             
-                      // Perform a Discovery to find all/any compatiable devices on the LAN.  
-                      // Returns a list of all Sony Devices that matches service criteria.  
-                      // Send null as default to locate Sony devices that support the IRCC service.  
-                      // If a different service is used, the SonyAPILib may NOT function properly. (To be Used in Future projects)  
-                      // Return value is a list with each item containg a SonyDevice object.  
-                      Console.WriteLine("Searching for Devices...");  
-                      List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);  
+       // Perform a Discovery to find all/any compatiable devices on the LAN.  
+       // Returns a list of all Sony Devices that matches service criteria.  
+       // Send null as default to locate Sony devices that support the IRCC service.  
+       // If a different service is used, the SonyAPILib may NOT function properly. (To be Used in Future projects)  
+       // Return value is a list with each item containg a SonyDevice object.  
+               Console.WriteLine("Searching for Devices...");  
+               List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);  
 
-                      // fDev.Count will return the number of devices found  
-                      #region Console Output   
-                      Console.WriteLine("Device Count: " + fDev.Count);  
-                      Console.WriteLine("---------------------------------");  
-                      int i = 0;  
-                      foreach (SonyAPI_Lib.SonyDevice fd in fDev)  
-                      {  
-                          Console.WriteLine(i + " - " + fd.Name);  
-                          i = i + 1;  
-                      }  
-                      Console.WriteLine("---------------------------------");  
-                      #endregion  
-                      // TODO: Here you can perform task or other code as to which device to select or use.  
-                      // You could also do a For Next loop and go through each one  
-            
-                      // This example checks if there are any devices in the list  
-                      if (fDev.Count > 0)  
-                      {  
-                          // Allow User to select the device to test  
-                          Console.WriteLine("Enter the Device # to Test");  
-                          string cki;  
-                          cki = Console.ReadLine();  
-                          SonyAPI_Lib.SonyDevice selDev = new SonyAPI_Lib.SonyDevice();  
+       // fDev.Count will return the number of devices found  
+               Console.WriteLine("Device Count: " + fDev.Count);  
+               Console.WriteLine("---------------------------------");  
+               int i = 0;  
+               foreach (SonyAPI_Lib.SonyDevice fd in fDev)  
+               {  
+                   Console.WriteLine(i + " - " + fd.Name);  
+                   i = i + 1;  
+               }  
+               Console.WriteLine("---------------------------------");  
 
-                          // Here you can save the device information to a database or text file.  
-                          // This will allow you to Initialize a device WITHOUT having to run the sonyDiscover() method.  
-                          // Once you have discovered the devices, saving their information will speed up your application the next time you run it!  
-                          // You can Initialize a device with as minimimal of information as:   
-                          //     1) The Name - MUST Match what the device returns as it's name with the property:    selDev.Name  
-                          //     2) The IP address of the device:  selDev.Device_IP_Address  
-                          //     3) The Port the device uses to communicate (Not always required) :    selDev.Device_Macaddress  
-                          //   
-                          //  
+       // TODO: Here you can perform task or other code as to which device to select or use.  
+       // You could also do a For Next loop and go through each one  
+           
+       // This example checks if there are any devices in the list  
+               if (fDev.Count > 0)  
+               {  
+                   // Allow User to select the device to test  
+                   Console.WriteLine("Enter the Device # to Test");  
+                   string cki;  
+                   cki = Console.ReadLine();  
+                   SonyAPI_Lib.SonyDevice selDev = new SonyAPI_Lib.SonyDevice();  
 
-                          // Now we initialize a new sonyDevice object with the selected device above.  
-                          #region initialize(SonyDevice device)  
-                          // selDev or each item in the list fDev[] is a SonyDevice object.  
+           // Here you can save the device information to a database or text file.  
+           // This will allow you to Initialize a device WITHOUT having to run the sonyDiscover() method.  
+           // Once you have discovered the devices, saving their information will speed up your application the next time you run it!  
+           // You can Initialize a device with as minimimal of information as:   
+           //     1) The Name - MUST Match what the device returns as it's name with the property:    selDev.Name  
+           //     2) The IP address of the device:  selDev.Device_IP_Address  
+           //     3) The Port the device uses to communicate (Not always required) :    selDev.Device_Macaddress  
+ 
+           // Now we initialize a new sonyDevice object with the selected device above.  
+           // selDev or each item in the list fDev[] is a SonyDevice object.  
 
-                          // To initialize with the default information retrieved from sonyDiscovery, use the following method:  
-                          // mySonyDevice.initialize(selDev) or mySonyDevice.initialize(fDev[1]) by setting the index of the list.  
+           // To initialize with the default information retrieved from sonyDiscovery, use the following method:  
+           // mySonyDevice.initialize(selDev) or mySonyDevice.initialize(fDev[1]) by setting the index of the list.  
 
-                          // You can manually initialize the sonyDevice by setting the device information yourself.  
-                          // To manually initialize without using sonyDiscovery, use the following method:  
-                          // mySonyDevice.initialize("Name","IP Address","Port","Server Mac")  
+           // You can manually initialize the sonyDevice by setting the device information yourself.  
+           // To manually initialize without using sonyDiscovery, use the following method:  
+           // mySonyDevice.initialize("Name","IP Address","Port","Server Mac")  
 
-                          // To use the information found by discovery, but need to override one of the elements, use the following method:  
-                          // mySonyDevice.initialize(selDev, Name, IP, Port, Server Mac);  
-                          // Set param to null to use the default information.  
-                          Console.WriteLine("");  
-                          Console.WriteLine(fDev[Convert.ToInt32(cki)].Name + ": Performing Initilization....");  
+           // To use the information found by discovery, but need to override one of the elements,  
+              use the following method:  
+           // mySonyDevice.initialize(selDev, Name, IP, Port, Server Mac);  
+           // Set param to null to use the default information.  
+                   Console.WriteLine("");  
+                   Console.WriteLine(fDev[Convert.ToInt32(cki)].Name + ": Performing Initilization....");  
                           selDev.initialize(fDev[Convert.ToInt32(cki)]);  
 
                           #endregion  
