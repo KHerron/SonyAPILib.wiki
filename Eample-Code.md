@@ -35,25 +35,30 @@ For complete example text, [[see project code pages|SonyAPILib]].
             
                // 1st create new instance of the SonyAPILib  
                // This Class will be used to Discover Sony Devices on the LAN.  
+
                SonyAPI_Lib mySonyLib = new SonyAPI_Lib();  
            
                // Next Set the API logging information.  
                // Enable Logging: default is set to FALSE.  
+
                mySonyLib.LOG.enableLogging = true;  
           
                // Set Logging Level.   
                // Set to "Basic" to Log Minimum information  
                // Set to "All" for all Logging information  
                // Default is set to "Basic"  
+
                mySonyLib.LOG.enableLogginglev = "All";  
 
                // Set where the logging file will be saved.  
                // Folder will be created if it does not exist!  
                // Default is set to C:\ProgramData\Sony  
+
                mySonyLib.LOG.loggingPath = null;  
 
                // Set the name of the Logging file.  
                // Default is set to SonyAPILib_LOG.txt  
+
                mySonyLib.LOG.loggingName = "SonyAPILib_LOG.txt";  
 
                // Clears the existing log file and starts a new one  
@@ -69,7 +74,6 @@ For complete example text, [[see project code pages|SonyAPILib]].
                // service.  
                // If a different service is used, the SonyAPILib may NOT function  
                //properly. (To be Used in Future projects)  
-
                // Return value is a list with each item containg a SonyDevice object.  
 
                Console.WriteLine("Searching for Devices...");  
@@ -101,74 +105,68 @@ For complete example text, [[see project code pages|SonyAPILib]].
                    cki = Console.ReadLine();  
                    SonyAPI_Lib.SonyDevice selDev = new SonyAPI_Lib.SonyDevice();  
 
-                   // Here you can save the device information to a database or text file.  
-                   // This will allow you to Initialize a device WITHOUT having to run the  
-                   // sonyDiscover() method.  
-                   // Once you have discovered the devices, saving their information will  
-                   // speed up your application the next time you run it!  
-
-                   // You can Initialize a device with as minimimal of information as:   
-                   //    1) The Name - MUST Match what the device returns as it's name  
+                   // Here you can save the device information to a database or text  
+                   // file. This will allow you to Initialize a device WITHOUT having  
+                   // to run the sonyDiscover() method.  
+                   // Once you have discovered the devices, saving their information  
+                   // will speed up your application the next time you run it!  
+                   // You can Initialize a device with as minimal of information as:   
+                   //    1) Name - MUST Match what the device returns as it's name  
                    //       with the property: selDev.Name  
-                   //    2) The IP address of the device:  selDev.Device_IP_Address  
+                   //    2) IP Address of the device:  selDev.Device_IP_Address  
  
-                   // Now we initialize a new sonyDevice object with the selected device  
-                   // above. selDev or each item in the list fDev[] is a SonyDevice object.  
+                   // Now we to initialize a new sonyDevice object with the selected  
+                   // device above. selDev or each item in the list fDev[] is a   
+                   // SonyDevice object. To initialize with the default information  
+                   // retrieved from sonyDiscovery, use the following method:  
+                   // mySonyDevice.initialize(selDev) or   
+                   // mySonyDevice.initialize(fDev[0]) by changing the index.  
 
-                   // To initialize with the default information retrieved from  
-                   // sonyDiscovery, use the following method:  
-                   // mySonyDevice.initialize(selDev) or mySonyDevice.initialize(fDev[1])  
-                   // by setting the index of the list.  
-
-                   // You can manually initialize the sonyDevice by setting the device  
-                   // information yourself.  
-                   // To manually initialize without using sonyDiscovery, use the following  
-                   // method: mySonyDevice.initialize("Name","IP Address","Port","Server Mac")  
-
-                   // To use the information found by discovery, but need to override one of  
-                   // the elements, use the following method:  
-                   // mySonyDevice.initialize(selDev, Name, IP, Port, Server Mac);  
-                   // Set param to null to use the default information.  
+                   // You can manually initialize the sonyDevice by setting the  
+                   // device information yourself.  
+                   // To manually initialize without using sonyDiscovery, use the  
+                   // following method: 
+                   // mySonyDevice.Name = "FriendlyDeviceName"; //Must match device
+                   // mySonyDevice.Device_IP_Address = "192.168.1.111";
+                   // mySonyDevice.Server_Name="My_Application_Name";
+                   // mySonyDevice.initilize();
+  
                    Console.WriteLine("");  
-                   Console.WriteLine(fDev[Convert.ToInt32(cki)].Name + ": Performing Initilization....");  
-                          selDev.initialize(fDev[Convert.ToInt32(cki)]);  
+                   Console.WriteLine(fDev[Convert.ToInt32(cki)].Name + ": Performing  
+                   Initilization....");  
+                   selDev.initialize(fDev[Convert.ToInt32(cki)]);  
 
-                          #endregion  
 
-                          // Next we will check the status of the device.  
-                          #region Check Status  
+                   // Next we will check the status of the device.  
                 
-                          //The following will return the current status of the device  
-                          //The value returned is: status_name:value  
-                          //An example would be: viewing:TV  
-                          //An emplty string "" will be returned if there is no response from the device. This could also mean the device is off.  
-                          //Also, this method requires the device to be registered, so if this returns any values, then Registration = True.  
-                          Console.WriteLine(selDev.Name + ": Checking Device Status....");  
-                          string status = selDev.checkStatus();   
-                          if (status == "" | status == null)  
-                          {  
-                              // NO Response!!  
-                          }  
-                          else  
-                          {  
-                              #region Console Output  
-                              Console.WriteLine("");  
-                              Console.WriteLine("Get Status returned: " + status);  
-                              Console.WriteLine("---------------------------------");  
-                              Console.WriteLine("");  
-                              #endregion  
-                          }  
-                         
-                          #endregion  
+                   // The following will return the current status of the device  
+                   // The value returned is: status_name:value  
+                   // An example would be: viewing:TV  
+                   // An empty string "" will be returned if there is no response from  
+                   // the device. This could also mean the device is off.  
+                   // Also, this method requires the device to be registered, so if this  
+                   // returns any values, then Registration = True.  
 
-                          // Now we must register with the device  
-                          #region register()  
+                   Console.WriteLine(selDev.Name + ": Checking Device Status....");  
+                   string status = selDev.checkStatus();   
+                   if (status == "" | status == null)  
+                   {  
+                       // NO Response!!  
+                   }  
+                   else  
+                   {  
+                       Console.WriteLine("");  
+                       Console.WriteLine("Get Status returned: " + status);  
+                       Console.WriteLine("---------------------------------");  
+                       Console.WriteLine("");  
+                   }  
 
-                          //If device Registered property = true, then skip registration  
-                          bool mySonyReg;  
-                          if (selDev.Registered == false)  
-                          {  
-                              Console.WriteLine(selDev.Name + ": Performing Registration....");  
+                   // Now we check if the device has be Registered  
+                   //If device Registered property = true, then skip registration  
+
+                   if (selDev.Registered == false)  
+                   {  
+                       Console.WriteLine(selDev.Name + ": Performing Registration....");  
                               Console.WriteLine("Before continuing, you may need to set the device to Registration Mode,");  
                               Console.WriteLine("Confirm Registration or enter the Registration PIN code.");  
                               Console.WriteLine("Go to the device and perfrom any step, or be ready to before hitting enter below!");  
