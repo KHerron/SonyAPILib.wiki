@@ -6,7 +6,7 @@ Console Application Example
 For complete example text, [[see project code pages|SonyAPILib]].
 
 ===
-    `using System;  
+     using System;  
      using System.Collections.Generic;  
      using System.Linq;  
      using System.Text;  
@@ -397,4 +397,4 @@ For complete example text, [[see project code pages|SonyAPILib]].
                       }  
                   }  
               }  
-          }`  
+          }  
