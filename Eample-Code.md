@@ -31,7 +31,7 @@ For complete example text, [[see project code pages|SonyAPILib]].
                {  
                Console.WriteLine("SonyAPILib v5.0 by: Kirk Herron");  
                Console.WriteLine("Starting Console Example Program");  
-               Console.WriteLine("================================");  
+               Console.WriteLine("================================");
             
                // 1st create new instance of the SonyAPILib  
                // This Class will be used to Discover Sony Devices on the LAN.  
