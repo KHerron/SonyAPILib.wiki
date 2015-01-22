@@ -6,21 +6,21 @@ Console Application Example
 For complete example text, [[see project code pages|SonyAPILib]].
 
 ===
-     using System;  
-     using System.Collections.Generic;  
-     using System.Linq;  
-     using System.Text;  
-     using System.Threading.Tasks;  
-     using SonyAPILib;  
+    using System;  
+    using System.Collections.Generic;  
+    using System.Linq;  
+    using System.Text;  
+    using System.Threading.Tasks;  
+    using SonyAPILib;  
 
-     // SonyAPILib.dll library written by Kirk Herron.
-     // This Example explains how to use the SonyAPILib in your own applications.
-     // This API connects to Sony Smart Devices(TV, Blue Ray, Tuners) via LAN or Wifi  
-     // connection.
-     // Provides a method to send IRCC Remote control commands throught the LAN  
-     // connection and remotely control the device.
-     // Retrives the devices Remote Command list for your own use or needs.
-     // Uses UPnP Protocols for device discovery and future advanced features.
+    // SonyAPILib.dll library written by Kirk Herron.  
+    // This Example explains how to use the SonyAPILib in your own applications.  
+    // This API connects to Sony Smart Devices(TV, Blue Ray, Tuners) via LAN or Wifi    
+    // connection.  
+    // Provides a method to send IRCC Remote control commands throught the LAN   
+    // connection and remotely control the device.  
+    // Retrives the devices Remote Command list for your own use or needs.  
+    // Uses UPnP Protocols for device discovery and future advanced features.  
      
      namespace SmartRemote_CS  
      {  
@@ -167,22 +167,31 @@ For complete example text, [[see project code pages|SonyAPILib]].
                    if (selDev.Registered == false)  
                    {  
                        Console.WriteLine(selDev.Name + ": Performing Registration....");  
-                              Console.WriteLine("Before continuing, you may need to set the device to Registration Mode,");  
-                              Console.WriteLine("Confirm Registration or enter the Registration PIN code.");  
-                              Console.WriteLine("Go to the device and perfrom any step, or be ready to before hitting enter below!");  
+                              Console.WriteLine("Before continuing, you may need to set 
+                              the device to Registration Mode,");  
+                              Console.WriteLine("Confirm Registration or enter the  
+                              Registration PIN code.");  
+                              Console.WriteLine("Go to the device and perfrom any step,  
+                              or be ready to before hitting enter below!");  
                               Console.WriteLine("=====================================");  
                               Console.WriteLine("Hit any key to continue");  
                               Console.ReadKey();  
+
                               // The next method is very IMPORTANT.  
-
-                              // YOU MUST RUN THE FOLLOWING METHOD AND RECEIVE A SUCCESSFUL RETURN at least ONCE!  
-                              // Before you can send any IRCC commands or receive and data back from the device!  
-
-                              // The very first time this is executed, you will need to be at your device (TV, Blue Ray)  
-                              // to confim the registration. Also, some devices (Blue Ray, Home Theater Tuners) require you to put  
-                              // the device in to "Registration" mode, before you try to register this application as  
-                              // a controlling device. (Registration uses the MAC address of the computer/device trying  
-                              //to gain control). If installed on more than 1 computer, each one will require registration.  
+                              // YOU MUST RUN THE FOLLOWING METHOD AND RECEIVE A SUCCESSFUL  
+                                 RETURN at least ONCE!  
+                              // Before you can send any IRCC commands or receive and data  
+                                 back from the device!  
+                              // The very first time this is executed, you will need to be  
+                                 at your device (TV, Blue Ray)  
+                              // to confim the registration. Also, some devices (Blue Ray,  
+                                 Home Theater Tuners) require you to put  
+                              // the device in to "Registration" mode, before you try to  
+                                 register this application as  
+                              // a controlling device. (Registration uses the MAC address  
+                                 of the computer/device trying  
+                              // to gain control). If installed on more than 1 computer,  
+                                 each one will require registration.  
 
                               // Register as Controller   
                               // Returns true if successful  
@@ -196,7 +205,8 @@ For complete example text, [[see project code pages|SonyAPILib]].
                                   //Check if Generaton 3. If yes, prompt for pin code  
                                   if (selDev.Generation == 3)  
                                   {  
-                                      Console.WriteLine("Before continuing, you may need to set the device to Registration Mode");  
+                                      Console.WriteLine("Before continuing, you may need  
+                                      to set the device to Registration Mode");  
                                       string ckii;  
                                       ckii = Console.ReadLine();  
                                       // Send PIN code to TV to create Autorization cookie  
