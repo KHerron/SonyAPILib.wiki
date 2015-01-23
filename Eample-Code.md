@@ -35,24 +35,32 @@ For complete example text, [[see project code pages|SonyAPILib]].
            
               // 1st create new instance of the SonyAPILib  
               // This Class will be used to Discover Sony Devices on the LAN.  
+
                SonyAPI_Lib mySonyLib = new SonyAPI_Lib();  
           
               // Next Set the API logging information.  
               // Enable Logging: default is set to FALSE.  
+
                mySonyLib.LOG.enableLogging = true;  
          
               // Set Logging Level.   
               // Set to "Basic" to Log Minimum information  
               // Set to "All" for all Logging information  
               // Default is set to "Basic"  
+
                mySonyLib.LOG.enableLogginglev = "All";  
+
                // Set where the logging file will be saved.  
               // Folder will be created if it does not exist!  
               // Default is set to C:\ProgramData\Sony  
+
                mySonyLib.LOG.loggingPath = null;  
+
                // Set the name of the Logging file.  
               // Default is set to SonyAPILib_LOG.txt  
+
                mySonyLib.LOG.loggingName = "SonyAPILib_LOG.txt";  
+
                // Clears the existing log file and starts a new one  
               // enter a new name as the Param, and log file will be copied to new  
               //name before it is cleared.  
@@ -66,10 +74,13 @@ For complete example text, [[see project code pages|SonyAPILib]].
               // If a different service is used, the SonyAPILib may NOT function  
               //properly. (To be Used in Future projects)  
               // Return value is a list with each item containg a SonyDevice object.  
-               Console.WriteLine("Searching for Devices...");  
+
+              Console.WriteLine("Searching for Devices...");  
               List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);  
-               // fDev.Count will return the number of devices found  
-               Console.WriteLine("Device Count: " + fDev.Count);  
+
+              // fDev.Count will return the number of devices found  
+
+              Console.WriteLine("Device Count: " + fDev.Count);  
               Console.WriteLine("---------------------------------");  
               int i = 0;  
               foreach (SonyAPI_Lib.SonyDevice fd in fDev)  
@@ -78,10 +89,12 @@ For complete example text, [[see project code pages|SonyAPILib]].
                   i = i + 1;  
               }  
               Console.WriteLine("---------------------------------");  
+
               // TODO: Here you can perform task or other code as to which device  
               // to select or use.  
               // You could also do a For Next loop and go through each one  
               // This example checks if there are any devices in the list  
+
                if (fDev.Count > 0)  
               {  
                   // Allow User to select the device to test  
@@ -120,9 +133,7 @@ For complete example text, [[see project code pages|SonyAPILib]].
                   Initilization....");  
                   selDev.initialize(fDev[Convert.ToInt32(cki)]);  
 
-
                   // Next we will check the status of the device.  
-               
                   // The following will return the current status of the device  
                   // The value returned is: status_name:value  
                   // An example would be: viewing:TV  
@@ -163,19 +174,19 @@ For complete example text, [[see project code pages|SonyAPILib]].
 
                       // The next method is very IMPORTANT.  
                       // YOU MUST RUN THE FOLLOWING METHOD AND RECEIVE A SUCCESSFUL  
-                         RETURN at least ONCE!  
+                      // RETURN at least ONCE!  
                       // Before you can send any IRCC commands or receive and data  
-                         back from the device!  
+                      // back from the device!  
                       // The very first time this is executed, you will need to be  
-                         at your device (TV, Blue Ray)  
+                      // at your device (TV, Blue Ray)  
                       // to confim the registration. Also, some devices (Blue Ray,  
-                         Home Theater Tuners) require you to put  
+                      // Home Theater Tuners) require you to put  
                       // the device in to "Registration" mode, before you try to  
-                         register this application as  
+                      // register this application as  
                       // a controlling device. (Registration uses the MAC address  
-                         of the computer/device trying  
+                      // of the computer/device trying  
                       // to gain control). If installed on more than 1 computer,  
-                         each one will require registration.  
+                      // each one will require registration.  
 
                       // Register as Controller   
                       // Returns true if successful  
@@ -184,7 +195,7 @@ For complete example text, [[see project code pages|SonyAPILib]].
                       mySonyReg = selDev.register();  
 
                       // Check if register returned false  
-                      if (mySonyReg == false)  
+                      if (selDev.Registration == false)  
                       {  
                           //Check if Generaton 3. If yes, prompt for pin code  
                           if (selDev.Generation == 3)  
@@ -192,7 +203,8 @@ For complete example text, [[see project code pages|SonyAPILib]].
                               Console.WriteLine("Before continuing, you may need  
                               to set the device to Registration Mode");  
                               string ckii;  
-                              ckii = Console.ReadLine();  
+                              ckii = Console.ReadLine();
+  
                               // Send PIN code to TV to create Autorization cookie  
                               Console.WriteLine("Sending Authitication PIN Code.");  
                               mySonyReg = selDev.sendAuth(ckii);  
@@ -237,11 +249,17 @@ For complete example text, [[see project code pages|SonyAPILib]].
                       Console.WriteLine("");  
                   }  
 
-                  // Get the IRCC command list from the device so we know it's capabilities.  
-                  // The next command is used to retrieve the IRCC command list from the device.  
-                  // ### You must register before this method will return any data ###  
-                  // This method will populate the Commands list in the SonyDevice object when executed.  
-                  // This Methed also returnes a string that contains the contents of the Devices Command List XML file for your own use.  
+                  // Get the IRCC command list from the device so we know it's  
+                  // capabilities.  
+                  // The next command is used to retrieve the IRCC command list  
+                  // from the device.
+  
+                  // YOU MUST REGISTER BEFORE THIS METHOD WILL RETURN ANY DATA
+                  // This method will populate the Commands list in the SonyDevice  
+                  // object when executed.  
+                  // This Methed also returnes a string that contains the contents  
+                  // of the Devices Command List XML file for your own use.  
+
                   Console.WriteLine(selDev.Name + ": Retrieving Remote Command List");  
                   string CmdList = selDev.get_remote_command_list();  
 
@@ -263,12 +281,16 @@ For complete example text, [[see project code pages|SonyAPILib]].
                   }  
 
                   // Get the IRCC command value by searching the command name  
-                  // The next method is used to search for an IRCC_Command that matches the param.  
+                  // The next method is used to search for an IRCC_Command that matches  
+                  // the param.  
                   // param is a string containing the command name to search for.  
                   // Returns a string containing the command's value (If Successful)  
-                  // Returns a Null if the search command is not found in the devices IRCC command list  
+                  // Returns a Null if the search command is not found in the devices  
+                  // IRCC command list  
                   // This example will search for the command "ChannelUp"  
-                  Console.WriteLine(selDev.Name + ": Retrieving Command Value for: VolumeUp");  
+
+                  Console.WriteLine(selDev.Name + ": Retrieving Command Value for:  
+                  VolumeUp");  
                   string irccCmd = selDev.getIRCCcommandString("VolumeUp");  
 
                   //Check if command was found  
@@ -284,18 +306,25 @@ For complete example text, [[see project code pages|SonyAPILib]].
                       Console.WriteLine("Command Value: " + irccCmd);  
                       Console.WriteLine("---------------------------------");  
                       Console.WriteLine("");  
-                      Console.WriteLine("Now we are ready to try to send a few IRCC commands to the device");  
+                      Console.WriteLine("Now we are ready to try to send a few IRCC  
+                      commands to the device");  
                       Console.WriteLine("Hit any key to continue");  
                       Console.ReadKey();  
                   }  
   
-                  // Next are 4 examples of how you can send the IRCC commands to the device  
-                  // This first example will send a "VolumeUp" command value to the device  
+                  // Next are 4 examples of how you can send the IRCC commands to the  
+                  // device  
+                  // This first example will send a "VolumeUp" command value to the  
+                  // device  
                   // it asumes we already know the value to send to the device.  
-                  // We will use the irccCmd we retrieved above in the getIRCCCommandString method.  
-                  Console.WriteLine(selDev.Name + ": Sending Command Value " + irccCmd + " to device");  
+                  // We will use the irccCmd we retrieved above in the getIRCCCommandString  
+                  // method.  
+
+                  Console.WriteLine(selDev.Name + ": Sending Command Value " + irccCmd + "  
+                  to device");  
                   string results = selDev.send_ircc(irccCmd);  
-                  System.Threading.Thread.Sleep(500);  // give the device time to react before sending another command  
+                  System.Threading.Thread.Sleep(500);  // give the device time to react before  
+                  sending another command  
          
                   // Show the IRCC_Command value found information  
                   Console.WriteLine("Sent Command: VolumeUp:" + irccCmd);  
@@ -303,22 +332,27 @@ For complete example text, [[see project code pages|SonyAPILib]].
                   Console.WriteLine("---------------------------------");  
                   Console.ReadKey();  
 
-                  // The next example will use the getIRCCcommandString("CommandName") method to get the command value for "VolumeDown".  
+                  // The next example will use the getIRCCcommandString("CommandName") method  
+                  // to get the command value for "VolumeDown".  
                   // Then send it to the device  
+
                   Console.WriteLine(selDev.Name + ": Sending Command VolumeDown to device");  
                   String mycommand = selDev.getIRCCcommandString("VolumeDown");  
                   selDev.send_ircc(mycommand);  
-                  System.Threading.Thread.Sleep(500);  // give the device time to react before sending another command  
+                  System.Threading.Thread.Sleep(500);  // give the device time to react before  
+                  //sending another command  
                   // Show the IRCC_Command value found information  
                   Console.WriteLine("Sent Command: VolumeDown:" + mycommand);  
                   Console.WriteLine("Hit any key to continue");  
                   Console.WriteLine("---------------------------------");  
                   Console.ReadKey();  
 
-                  // The next example will use a combination of both examples above for the command "VolumeUp".  
+                  // The next example will use a combination of both examples above for  
+                  // the command "VolumeUp".  
+
                   Console.WriteLine(selDev.Name + ": Sending Command VolumeUp to device again");  
                   selDev.send_ircc(selDev.getIRCCcommandString("VolumeUp"));  
-                  System.Threading.Thread.Sleep(500);  // give the device time to react before sending another command  
+                  System.Threading.Thread.Sleep(500);  
 
                   // Show the IRCC_Command value found information  
                   Console.WriteLine("Sent Command: VolumeUp:" + mycommand);  
@@ -326,16 +360,20 @@ For complete example text, [[see project code pages|SonyAPILib]].
                   Console.WriteLine("---------------------------------");  
                   Console.ReadKey();  
 
-                  // The next example will use the "channel_set" method to send a complete channel number.  
-                  // This example will use channel 47.1 since it is a valid station in my area. You can change this to what ever you need to.  
-                  // This example should only be used on TV's, as Home theater systems and DVD players will not respond to this!  
+                  // The next example will use the "channel_set" method to send a complete  
+                  // channel number.  
+                  // This example will use channel 47.1 since it is a valid station in my  
+                  // area. You can change this to what ever you need to.  
+                  // This example should only be used on TV's, as Home theater systems and  
+                  // DVD players will not respond to this!  
 
-                  Console.WriteLine(selDev.Name + ": Sending a Set Channel command to device, if device is a TV");  
+                  Console.WriteLine(selDev.Name + ": Sending a Set Channel command to device,  
+                  if device is a TV");  
                   string checkChannel = selDev.getIRCCcommandString("ChannelUp");  
                   if (checkChannel != "")  
                   {  
                       selDev.channel_set("47.1");  
-                      System.Threading.Thread.Sleep(500);  // give the device time to react before sending another command  
+                      System.Threading.Thread.Sleep(500);  
                   }  
 
                   // Show the Set Channel Information  
