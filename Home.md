@@ -1,9 +1,9 @@
-# Welcome to the SonyAPILib C# wiki!
+# Welcome to the SonyAPILib wiki!
 
-## SonyAPILib.dll v5.0  
-# Written by: Kirk Heron 2014-2015
+## SonyAPILib.dll v5.2  
+# Written by: Kirk Heron 2015
 
-This C# API provides 4 stages of Methods and Properties used to Discover, Register and Control Sony Smart devices equipped with a LAN or WiFi port and has the IRCC UPnP service installed.
+This API provides 4 stages of Methods and Properties used to Discover, Register and Control Sony Smart devices equipped with a LAN or WiFi port and has the IRCC UPnP service installed.
 
 See [[Sony API Library Class|Sony API Library Class]]
 
