@@ -3,7 +3,7 @@
 ## SonyAPILib.dll v5.2  
 # Written by: Kirk Heron 2015
 
-This API Library Methods and Properties used to: Discover, Register and Control UPnP/DLNA devices equipped with a LAN or WiFi port. Even though this API was created to control Sony devices, it can also be used to control ANY UPnP/DLNA device that is running one of the following services:
+This API Library Methods and Properties can be used to: Discover, Register and Control UPnP/DLNA devices equipped with a LAN or WiFi port. Even though this API was created to control Sony devices, it can also be used to control ANY UPnP/DLNA device that is running one of the following services:
 
 * RenderingControl - urn:schemas-upnp-org:service:RenderingControl:1  
 * AVTransport - urn:schemas-upnp-org:service:AVTransport:1  
