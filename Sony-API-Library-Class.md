@@ -1,7 +1,7 @@
 ## SonyAPI_Lib Class
 requires .NET Framework 4.0  
 
-This is the Main class of the API.  
+**This is the Main class of the API.** 
 
 ***
 
