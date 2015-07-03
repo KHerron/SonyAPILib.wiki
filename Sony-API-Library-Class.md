@@ -5,19 +5,25 @@ This is the Main class of the API.
 
 ***
 
-### **References Required**  
-`SonyAPILib.dll`  
-
+### **References Required**   
+'NewtonSoft.Json.dll
 ***
 
 ### **Syntax**  
-`public class SonyAPI_Lib()`  
+`public SonyAPI_Lib()`  
 
 ***
 
 ### **Partial Classes**  
 [[Locate|.Locate Class]] - `Locator Class used for Device Discovery, Loading and Saving.`  
 [[LOG|.LOG Class]] - `Log Class used for API Logging information. `  
+[[SonyDevice|.SonyDevice Class]] - `Sony Device Class used for API Logging information. `  
+[[IRCC|.IRCC Class]] - `IRCC Service Class used to execute and read IRCC actions and Properties. `  
+[[RenderingControl|.Rendering Control Class]] - `Rendering Control Service Class used to execute and read Rendering Control actions and Properties. `  
+[[ConnectionManager|.ConnectionManger Class]] - `Connection Manager Service Class used to execute and read Connection Manager actions and Properties. `  
+[[AVTransport|.AVTransport Class]] - `AVTransport Service Class used to execute and read AVTransport actions and Properties. `  
+[[Party|.Party Class]] - `Party Service Class used to execute and read Party actions and Properties. `  
+[[ContentDirectory|.ContentDirectory Class]] - `Content Directory Service Class used to execute and read Content Directory actions and Properties. `  
 ***
 
 ### **Constructors**  
