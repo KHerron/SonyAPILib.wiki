@@ -6,7 +6,7 @@ This is the Main class of the API.
 ***
 
 ### **References Required**   
-'NewtonSoft.Json.dll
+NewtonSoft.Json.dll
 ***
 
 ### **Syntax**  
