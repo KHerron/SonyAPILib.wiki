@@ -32,6 +32,6 @@ Be sure to add a reference to the SonyAPILib.dll, and then add `using SonyAPILib
 Then create a new instance of the API Library like this:    
 `SonyAPI_Lib mySonyLib = new SonyAPI_Lib();`  
 
-Access partial classes, like this:
+Access partial classes, like this:  
 `mySonyLib.LOG.enableLogging = true;`  
 `mySonyLib.ircc1.XSendIRCC(myDevice, "AABBCCDDEEFFGG==");`  
