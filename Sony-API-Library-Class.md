@@ -34,4 +34,7 @@ Then create a new instance of the API Library like this:
 
 Access partial classes, like this:  
 `mySonyLib.LOG.enableLogging = true;`  
+`List<string> fdev = mySonyLib.locate.locateDevices();`  
+`SonyAPI_Lib.SonyDevice myDevice = new SonyDevice();`  
+`myDevice.buildFromDocumnet(new URI(fdev.[0].value.toString()));`  
 `mySonyLib.ircc1.XSendIRCC(myDevice, "AABBCCDDEEFFGG==");`  
