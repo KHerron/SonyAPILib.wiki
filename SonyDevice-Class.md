@@ -15,41 +15,6 @@ This class contains all the methods and Properties used in Initializing, Registe
 ***
 
 ### Methods
-**.initialize** - This method is used to initialize the SonyDevice with all information required to Access and Control the Sony device.  
-
-Syntax 1: `SonyDevice.initialize();`  
-Syntax 2: `SonyDevice.initialize(SonyDevice);`  
-
-**NOTE:** This method requires the SonyDevice's "Name" and "Device_IP_Address" properties be set **PRIOR** to execution. This can be entered manually through user input, retrieved from a saved database or file, or retrieved using Discovery ([[See API Class|.APIClass]]).  
-
-The **Initialize** method will automatically perform the following task:  
-1. Determine what Generation the Device is.  
-2. Locate the Port number used in communications  
-3. Retrieve the Devices Mac Address if needed(Gen3)  
-4. Retrieve the Computers Mac Address(Used in Gen 1 & 2 registration and authentication)  
-5. Retrieve the IRCC Remote Command List from the device  
-6. Check to see if registration has been completed successfully Prior  
-7. If Gen 3 and Registration is TRUE, loads the saved cookie for authentication.  
-8. Checks the current Status of the device.  
-
-**IMPORTANT** You MUST initialize the device before performing any other task, such as registration, check status or sending commands.  
-
-The **Initialize** method has 2 overrides that provides 2 different ways to initialize the device.
-
-This example initializes a new SonyDevice object based on another SonyDevice object or the one returned from the Discovery() method.  
-
-    List<SonyAPI_Lib.SonyDevice> fDev = mySonyLib.API.sonyDiscover(null);  
-    SonyAPI_Lib.SonyDevice mySonyDev = new SonyAPI_Lib.SonyDevice();  
-    fDev[0].Server_Name = "TheNameofMyApplication";  
-    mySonyDev.initialize(fDev[0]);  
-
-This example manually initializes a new SonyDevice object without using the Discovery() method.  
-
-    SonyAPI_Lib.SonyDevice mySonyDev = new SonyAPI_Lib.SonyDevice();  
-    mySonyDev.Name = "Bravia KDL-48W600B";  
-    mySonyDev.Device_IP_Address = "192.168.0.222";  
-    mySonyDev.Server_Name = "TheNameofMyApplication";  
-    mySonyDev.initialize();  
 
 ===
 **.register** - This method is used to perform the Registration process with the Sony Device.  
