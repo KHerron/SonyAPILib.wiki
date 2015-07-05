@@ -12,8 +12,29 @@ Namespace: SonyAPILib
 ### LOG Properties  
 ### Properties
 #### enableLogging
-#### loggingLevel
+#### enableloggingLev
 #### loggingName
 #### loggingPath
 ### Methods
-#### WritetoLog(Message)
+#### Writetolog(Message, Override)
+#### clearLog(FileName)
+## SonyDevice
+### Properties
+#### Name
+#### Manufacture
+#### ModelName
+#### ModelDescription
+#### ModelNumber
+#### UDN
+#### DeviceType
+#### Device_IP_Address
+#### Device_Macadress
+#### Device_Port
+#### Commands
+#### Server_Macaddress
+#### Server_Name
+#### Cookie
+#### Registered
+#### Actionlist_Url
+#### ActionList
+#### DocumentURL
