@@ -10,3 +10,10 @@ Namespace: SonyAPILib
 #### DeviceSave(Path, Device Object)
 ## LOG  
 ### LOG Properties  
+### Properties
+#### enableLogging
+#### loggingLevel
+#### loggingName
+#### loggingPath
+### Methods
+#### WritetoLog(Message)
