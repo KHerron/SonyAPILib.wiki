@@ -19,4 +19,5 @@ All generations of **Sony** devices uses an IRCC Name:Value pair for sending com
 
 For more information see:  
 [[SonyAPI_Lib Class|1. SonyAPI_Lib Class]]   
-[[SonyAPI_Lib Changes|1.0 Changes]] 
+[[SonyAPI_Lib Changes|1.0 Changes]]  
+[[Structure|1.0.1 Structure]]
