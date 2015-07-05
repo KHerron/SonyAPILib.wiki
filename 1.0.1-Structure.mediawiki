@@ -1,4 +1,4 @@
-__ SonyAPILib Structure __
+==SonyAPILib Structure==  
 
 Namespace: SonyAPILib
 
