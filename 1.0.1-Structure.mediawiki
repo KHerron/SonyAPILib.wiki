@@ -3,8 +3,8 @@
 Namespace: SonyAPILib
 
 #SonyAPI_Lib Class
-##Locate
-### Methods
+  #Locate
+   # Methods
 #### locateDevices()
 #### DeviceLoad(Path)
 #### DeviceSave(Path, Device Object)
