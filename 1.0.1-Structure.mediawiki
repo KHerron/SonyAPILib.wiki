@@ -161,5 +161,20 @@ Namespace: SonyAPILib
 ## AVTransport1
 ## ConnectionManager1
 ## IRCC1
+### Methods
+#### XSendIRCC(Device, CommandValue)
+#### XGetStatus(Device)
 ## Party1
-## RenderingControl1 
+### Methods
+#### XAbort
+#### XEntry
+#### XExit
+#### XGetDeviceInfo
+#### XGetState
+#### XInvite
+#### XLeave
+#### XStart
+## RenderingControl1
+### Methods
+#### ListPresets(Device)
+#### SelectPreset(Device, PresetName)
