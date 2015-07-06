@@ -158,4 +158,8 @@ Namespace: SonyAPILib
 ###### sv_Channel
 ###### sv_InstanceID
 ###### sv_PresetName
- 
+## AVTransport1
+## ConnectionManager1
+## IRCC1
+## Party1
+## RenderingControl1 
