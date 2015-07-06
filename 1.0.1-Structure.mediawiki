@@ -71,6 +71,7 @@ Namespace: SonyAPILib
 ###### sv_CurrentTrackDuration
 ###### sv_CurrentTrackMetaData
 ###### sv_CurrentTrackURI
+###### sv_CurrentTransportActions
 ###### sv_LastChange
 ###### sv_NextAVTransportURI
 ###### sv_NextAVTransportURIMetaData
@@ -86,26 +87,55 @@ Namespace: SonyAPILib
 ###### sv_TransportPlaySpeed
 ###### sv_TransportState
 ###### sv_TransportStatus
-
-
-
-
-
-
-
-
-
-
-
-
-
-###### sv_CurrentTransportActions
 ###### sv_X_DLNA_RelativeBytePosition
 ###### sv_X_DLNA_AbsoluteBytePosition
 ###### sv_X_DLNA_CurrentTrackSize
 #### ConnectionManager
+##### Properties
+###### serviceType
+###### friendlyServiceIdentifier
+###### serviceID
+###### controlURL
+###### eventSubURL
+###### SCPDURL
+###### sv_AVTransportID
+###### sv_ConnectionID
+###### sv_ConnectionStatus
+###### sv_ConnectionManager
+###### sv_Direction
+###### sv_LastChange
+###### sv_PeerConnectionID
+###### sv_ProtocolInfo
+###### sv_ProtocolSink
+###### sv_RcsID
 #### IRCC
+##### Properties
+###### serviceType
+###### friendlyServiceIdentifier
+###### serviceID
+###### controlURL
+###### eventSubURL
+###### SCPDURL
+###### sv_CurrentStatus
+###### sv_LastChange
 #### Party
+##### Properties
+###### serviceType
+###### friendlyServiceIdentifier
+###### serviceID
+###### controlURL
+###### eventSubURL
+###### SCPDURL
+###### sv_LastChange
+###### sv_ListenersList
+###### sv_NumberOfListeners
+###### sv_PartyMode
+###### sv_PartySong
+###### sv_PartyState
+###### sv_SessionID
+###### sv_SingerCapability
+###### sv_TransportPort
+###### sv_UUID
 #### RenderingControl
 ##### Properties
 ###### serviceType
