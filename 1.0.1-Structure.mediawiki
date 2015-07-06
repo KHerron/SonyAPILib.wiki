@@ -52,6 +52,57 @@ Namespace: SonyAPILib
 #### send_text(Text)
 ### Service Classes
 #### AVTransport
+##### Properties
+###### controlURL
+###### eventSubURL
+###### serviceType
+###### friendlyServiceIdentifier
+###### SCPDURL
+###### serviceID
+###### sv_A_ARG_TYPE_SeekMode
+###### sv_A_ARG_TYPE_SeekTarget
+###### sv_A_ARG_TYPEInstanceID
+###### sv_AbsoluteCounterPosition
+###### sv_AbsoluteTimePosition
+###### sv_AVTransportURI
+###### sv_CurrentPlayMode
+###### sv_CurrentRecordQualityMode
+###### sv_CurrentTrack
+###### sv_CurrentTrackDuration
+###### sv_CurrentTrackMetaData
+###### sv_CurrentTrackURI
+###### sv_LastChange
+###### sv_NextAVTransportURI
+###### sv_NextAVTransportURIMetaData
+###### sv_NumberOfTracks
+###### sv_PlayBackStorageMedium
+###### sv_PossiblePlaybackStorageMedia
+###### sv_PossibleRecordStorageMedia
+###### sv_PossibleRecordQualityModes
+###### sv_RecordMediumWriteStatus
+###### sv_RecordStorageMedium
+###### sv_RelativeCounterPosition
+###### sv_RelativeTimePosition
+###### sv_TransportPlaySpeed
+###### sv_TransportState
+###### sv_TransportStatus
+
+
+
+
+
+
+
+
+
+
+
+
+
+###### sv_CurrentTransportActions
+###### sv_X_DLNA_RelativeBytePosition
+###### sv_X_DLNA_AbsoluteBytePosition
+###### sv_X_DLNA_CurrentTrackSize
 #### ConnectionManager
 #### IRCC
 #### Party
