@@ -38,3 +38,5 @@ Namespace: SonyAPILib
 #### Actionlist_Url
 #### ActionList
 #### DocumentURL
+### Methods
+#### buildFromDocument(URL)
