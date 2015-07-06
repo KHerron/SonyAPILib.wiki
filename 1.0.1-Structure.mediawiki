@@ -50,3 +50,24 @@ Namespace: SonyAPILib
 #### register()
 #### sendAuth()
 #### send_text(Text)
+### Service Classes
+#### AVTransport
+#### ConnectionManager
+#### IRCC
+#### Party
+#### RenderingControl
+##### Properties
+###### serviceType
+###### friendlyServiceIdentifier
+###### serviceID
+###### controlURL
+###### eventSubURL
+###### SCPDURL
+###### sv_LastChange
+###### sv_PresetNameList
+###### sv_Mute
+###### sv_Volume
+###### sv_Channel
+###### sv_InstanceID
+###### sv_PresetName
+ 
