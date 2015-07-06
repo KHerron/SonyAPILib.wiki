@@ -21,6 +21,13 @@ Namespace: SonyAPILib
 ## SonyDevice
 ### Properties
 #### ActionList
+##### getRemoteCommandList
+##### getStatus
+##### getSystemInformation
+##### getText
+##### RegisterMode
+##### RegisterUrl
+##### sendText
 #### Actionlist_Url
 #### Commands
 #### Cookie
