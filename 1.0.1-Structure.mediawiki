@@ -58,7 +58,7 @@ Namespace: SonyAPILib
 #### sendAuth()
 #### send_text(Text)
 ### Service Classes
-#### AVTransport
+#### avtransport1
 ##### Properties
 ###### controlURL
 ###### eventSubURL
@@ -97,7 +97,7 @@ Namespace: SonyAPILib
 ###### sv_X_DLNA_RelativeBytePosition
 ###### sv_X_DLNA_AbsoluteBytePosition
 ###### sv_X_DLNA_CurrentTrackSize
-#### ConnectionManager
+#### connectionmanager1
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -115,7 +115,7 @@ Namespace: SonyAPILib
 ###### sv_ProtocolInfo
 ###### sv_ProtocolSink
 ###### sv_RcsID
-#### IRCC
+#### ircc1
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -125,7 +125,7 @@ Namespace: SonyAPILib
 ###### SCPDURL
 ###### sv_CurrentStatus
 ###### sv_LastChange
-#### Party
+#### party1
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -143,7 +143,7 @@ Namespace: SonyAPILib
 ###### sv_SingerCapability
 ###### sv_TransportPort
 ###### sv_UUID
-#### RenderingControl
+#### renderingcontrol1
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
