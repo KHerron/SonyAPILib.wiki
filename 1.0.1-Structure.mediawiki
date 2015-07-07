@@ -2,7 +2,7 @@
 
 Namespace: SonyAPILib
 
-# SonyAPI_Lib Class
+# [[SonyAPI_Lib Class| 1.0 SonyAPILib Class]]
 ## Locate
 ### Methods
 #### locateDevices()
