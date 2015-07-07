@@ -58,7 +58,7 @@ Namespace: SonyAPILib
 #### sendAuth()
 #### send_text(Text)
 ### Service Classes
-#### avtransport1
+#### AVTransport
 ##### Properties
 ###### controlURL
 ###### eventSubURL
@@ -97,7 +97,7 @@ Namespace: SonyAPILib
 ###### sv_X_DLNA_RelativeBytePosition
 ###### sv_X_DLNA_AbsoluteBytePosition
 ###### sv_X_DLNA_CurrentTrackSize
-#### connectionmanager1
+#### ConnectionManager1
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -115,7 +115,7 @@ Namespace: SonyAPILib
 ###### sv_ProtocolInfo
 ###### sv_ProtocolSink
 ###### sv_RcsID
-#### ircc1
+#### IRCC
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -125,7 +125,7 @@ Namespace: SonyAPILib
 ###### SCPDURL
 ###### sv_CurrentStatus
 ###### sv_LastChange
-#### party1
+#### Party
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -143,7 +143,7 @@ Namespace: SonyAPILib
 ###### sv_SingerCapability
 ###### sv_TransportPort
 ###### sv_UUID
-#### renderingcontrol1
+#### RenderingControl
 ##### Properties
 ###### serviceType
 ###### friendlyServiceIdentifier
@@ -158,7 +158,7 @@ Namespace: SonyAPILib
 ###### sv_Channel
 ###### sv_InstanceID
 ###### sv_PresetName
-## AVTransport1
+## avtransport1
 ### Methods
 #### GetMediaInfo(Device)
 #### GetTransportInfo(Device)
@@ -176,14 +176,14 @@ Namespace: SonyAPILib
 #### Stop(Device)
 #### XGetOperationList(Device)
 #### XExecuteOperation(Device)
-## ConnectionManager1
+## connectionmanager1
 ### Methods
 #### 
-## IRCC1
+## ircc1
 ### Methods
 #### XGetStatus(Device)
 #### XSendIRCC(Device, CommandValue)
-## Party1
+## party1
 ### Methods
 #### XAbort(Device)
 #### XEntry(Device)
@@ -193,7 +193,7 @@ Namespace: SonyAPILib
 #### XInvite(Device)
 #### XLeave(Device)
 #### XStart(Device)
-## RenderingControl1
+## renderingcontrol1
 ### Methods
 #### GetMute(Device)
 #### GetVolume(Device)
