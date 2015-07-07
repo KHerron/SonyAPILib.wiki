@@ -159,22 +159,45 @@ Namespace: SonyAPILib
 ###### sv_InstanceID
 ###### sv_PresetName
 ## AVTransport1
+### Methods
+#### SetAVTransportURI(Device, URI, MetaData)
+#### SetNextAVTransportURI(Device,URI,MetaData)
+#### GetMediaInfo(Device)
+#### GetTransportInfo(Device)
+#### GetPosition(Device)
+#### GetDeviceCapabilities(Device)
+#### GetTransportSettings(Device)
+#### GetCurrentTransportActions(Device)
+#### Stop(Device)
+#### Play(Device)
+#### Pause(Device)
+#### Next(Device)
+#### Previous(Device)
+#### SetPlayMode(Device, PlayMode)
+#### XGetOperationList(Device)
+#### XExecuteOperation(Device)
 ## ConnectionManager1
+### Methods
+#### 
 ## IRCC1
 ### Methods
 #### XSendIRCC(Device, CommandValue)
 #### XGetStatus(Device)
 ## Party1
 ### Methods
-#### XAbort
-#### XEntry
-#### XExit
-#### XGetDeviceInfo
-#### XGetState
-#### XInvite
-#### XLeave
-#### XStart
+#### XAbort(Device)
+#### XEntry(Device)
+#### XExit(Device)
+#### XGetDeviceInfo(Device)
+#### XGetState(Device)
+#### XInvite(Device)
+#### XLeave(Device)
+#### XStart(Device)
 ## RenderingControl1
 ### Methods
 #### ListPresets(Device)
 #### SelectPreset(Device, PresetName)
+#### GetMute(Device)
+#### SetMute(Device, BoolVal)
+#### GetVolume(Device)
+#### SetVolume(Device, VolLevel)
