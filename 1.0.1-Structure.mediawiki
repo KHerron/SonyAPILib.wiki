@@ -18,7 +18,7 @@ Namespace: SonyAPILib
 #### [[1.2 LOG Class#writetologmessage override|Writetolog(Message, Override)]]
 #### [[1.2 LOG Class#clearlogfilename|clearLog(FileName)]]
 ## [[1.3 SonyDevice Class|SonyDevice Class]]
-### Properties
+### [[1.3 SonyDevice Class#properties|Properties]]
 #### ActionList
 ##### getRemoteCommandList
 ##### getStatus
