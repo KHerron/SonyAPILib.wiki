@@ -3,12 +3,12 @@
 Namespace: SonyAPILib
 
 # [[1. SonyAPI_Lib Class|SonyAPI_Lib Class]]
-## Locate
+## [[1.1 Locate|Locate]]
 ### Methods
 #### locateDevices()
 #### DeviceLoad(Path)
 #### DeviceSave(Path, Device Object)
-## LOG  
+## [[1.2 LOG|Log]]
 ### LOG Properties  
 ### Properties
 #### enableLogging
