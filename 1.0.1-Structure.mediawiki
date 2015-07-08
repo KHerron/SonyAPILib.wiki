@@ -19,16 +19,16 @@ Namespace: SonyAPILib
 #### [[1.2 LOG Class#clearlogfilename|clearLog(FileName)]]
 ## [[1.3 SonyDevice Class|SonyDevice Class]]
 ### [[1.3 SonyDevice Class#properties|Properties]]
-#### ActionList
-##### getRemoteCommandList
-##### getStatus
-##### getSystemInformation
-##### getText
-##### RegisterMode
-##### RegisterUrl
-##### sendText
-#### Actionlist_Url
-#### Commands
+#### [[1.3 SonyDevice Class#actionlist|ActionList]]
+##### [[1.3 SonyDevice Class#getremotecommandlist|getRemoteCommandList]]
+##### [[1.3 SonyDevice Class#getstatus|getStatus]]
+##### [[1.3 SonyDevice Class#getsysteminformation|getSystemInformation]]
+##### [[1.3 SonyDevice Class#gettext|getText]]
+##### [[1.3 SonyDevice Class#registermode|RegisterMode]]
+##### [[1.3 SonyDevice Class#registerurl|RegisterUrl]]
+##### [[1.3 SonyDevice Class#sendtext|sendText]]
+#### [[1.3 SonyDevice Class#actionlisturl|Actionlist_Url]]
+#### [[1.3 SonyDevice Class#commands|Commands]]
 #### Cookie
 #### DeviceType
 #### Device_IP_Address
