@@ -5,9 +5,9 @@ Namespace: SonyAPILib
 # [[1. SonyAPI_Lib Class|SonyAPI_Lib Class]]
 ## [[1.1 Locate Class|Locate Class]]
 ### [[1.1 Locate Class#Methods|Methods]]
-#### locateDevices()
-#### DeviceLoad(Path)
-#### DeviceSave(Path, Device Object)
+#### [[1.1 Locate Class#locateDevices|locateDevices()]]
+#### [[1.1 Locate Class#DeviceLoad|DeviceLoad(Path)]]
+#### [[1.1 Locate Class#DeviceSave|DeviceSave(Path, Device Object)]]
 ## [[1.2 LOG Class|Log Class]]
 ### LOG Properties  
 ### Properties
