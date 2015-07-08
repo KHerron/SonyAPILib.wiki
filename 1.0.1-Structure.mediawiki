@@ -46,6 +46,7 @@ Namespace: SonyAPILib
 #### [[1.3 SonyDevice Class#udn|UDN]]
 ### [[1.3 SonyDevice Class#methods|Methods]]
 #### [[1.3 SonyDevice Class#buildfromdocument|buildFromDocument(URL)]]
+#### [[1.3 SonyDevice Class#channel_set|channel_set(Channel)]]
 #### [[1.3 SonyDevice Class#checkreg|checkReg()]]
 #### [[1.3 SonyDevice Class#checkstatus|checkStatus()]]
 #### [[1.3 SonyDevice Class#getdevicemac|getDeviceMac()]]
