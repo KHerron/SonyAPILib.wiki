@@ -8,16 +8,15 @@ Namespace: SonyAPILib
 #### [[1.1 Locate Class#locatedevices|locateDevices()]]
 #### [[1.1 Locate Class#deviceloadpath|DeviceLoad(Path)]]
 #### [[1.1-Locate-Class#devicesavepath-device|DeviceSave(Path, Device Object)]]
-## [[1.2 LOG Class|Log Class]]
-### LOG Properties  
-### Properties
-#### enableLogging
-#### enableloggingLev
-#### loggingName
-#### loggingPath
-### Methods
-#### Writetolog(Message, Override)
-#### clearLog(FileName)
+## [[1.2 LOG Class|Log Class]]  
+### [[1.2 LOG Class#properties|Properties]]
+#### [[1.2 LOG Class#enable|Enable]]
+#### [[1.2 LOG Class#level|enableloggingLev]]
+#### [[1.2 LOG Class#name|loggingName]]
+#### [[1.2 LOG Class#path|loggingPath]]
+### [[1.2 LOG Class#methods|Methods]]
+#### [[1.2 LOG Class#writetologmessage override|Writetolog(Message, Override)]]
+#### [[1.2 LOG Class#clearlogfilename|clearLog(FileName)]]
 ## SonyDevice
 ### Properties
 #### ActionList
