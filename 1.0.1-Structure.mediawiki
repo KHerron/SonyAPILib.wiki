@@ -83,7 +83,7 @@ Namespace: SonyAPILib
 ###### [[1.3 SonyDevice Class#sv_nextavtransporturi|sv_NextAVTransportURI]]
 ###### [[1.3 SonyDevice Class#sv_nextavtransportmetadata|sv_NextAVTransportURIMetaData]]
 ###### [[1.3 SonyDevice Class#sv_numberoftracks|sv_NumberOfTracks]]
-###### [[1.3 SonyDevice Class#sv_playbackstoragemendium|sv_PlayBackStorageMedium]]
+###### [[1.3 SonyDevice Class#sv_playbackstoragemedium|sv_PlayBackStorageMedium]]
 ###### [[1.3 SonyDevice Class#sv_possibleplaybackstoragemedia|sv_PossiblePlaybackStorageMedia]]
 ###### [[1.3 SonyDevice Class#sv_possiblerecordstoragemedia|sv_PossibleRecordStorageMedia]]
 ###### [[1.3 SonyDevice Class#sv_possiblerecordqualitymodes|sv_PossibleRecordQualityModes]]
