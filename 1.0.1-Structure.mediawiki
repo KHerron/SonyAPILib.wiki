@@ -75,7 +75,7 @@ Namespace: SonyAPILib
 ###### [[1.3 SonyDevice Class#sv_currentplaymode|sv_CurrentPlayMode]]
 ###### [[1.3 SonyDevice Class#sv_currentrecordqualitymode|sv_CurrentRecordQualityMode]]
 ###### [[1.3 SonyDevice Class#sv_currenttrack|sv_CurrentTrack]]
-###### [[1.3 SonyDevice Class#sv_currenttrackposition|sv_CurrentTrackDuration]]
+###### [[1.3 SonyDevice Class#sv_currenttrackduration|sv_CurrentTrackDuration]]
 ###### [[1.3 SonyDevice Class#sv_currenttrackmetadata|sv_CurrentTrackMetaData]]
 ###### [[1.3 SonyDevice Class#sv_currenttrackuri|sv_CurrentTrackURI]]
 ###### [[1.3 SonyDevice Class#sv_currenttransportactions|sv_CurrentTransportActions]]
