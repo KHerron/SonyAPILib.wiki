@@ -91,7 +91,7 @@ Namespace: SonyAPILib
 ###### [[1.3 SonyDevice Class#sv_recordstoragemedium|sv_RecordStorageMedium]]
 ###### [[1.3 SonyDevice Class#sv_relativecounterposition|sv_RelativeCounterPosition]]
 ###### [[1.3 SonyDevice Class#sv_relativetimeposition|sv_RelativeTimePosition]]
-###### [[1.3 SonyDevice Class#sv_transportspeed|sv_TransportPlaySpeed]]
+###### [[1.3 SonyDevice Class#sv_transportplayspeed|sv_TransportPlaySpeed]]
 ###### [[1.3 SonyDevice Class#sv_transportstate|sv_TransportState]]
 ###### [[1.3 SonyDevice Class#sv_transportstatus|sv_TransportStatus]]
 ###### [[1.3 SonyDevice Class#sv_x_dlna_relativebyteposition|sv_X_DLNA_RelativeBytePosition]]
