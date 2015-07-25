@@ -67,36 +67,36 @@ Namespace: SonyAPILib
 ###### [[1.3 SonyDevice Class#scpdurl|SCPDURL]]
 ###### [[1.3 SonyDevice Class#serviceid|serviceID]]
 ###### [[1.3 SonyDevice Class#sv_a_arg_type_seekmode|sv_A_ARG_TYPE_SeekMode]]
-###### sv_A_ARG_TYPE_SeekTarget
-###### sv_A_ARG_TYPEInstanceID
-###### sv_AbsoluteCounterPosition
-###### sv_AbsoluteTimePosition
-###### sv_AVTransportURI
-###### sv_CurrentPlayMode
-###### sv_CurrentRecordQualityMode
-###### sv_CurrentTrack
-###### sv_CurrentTrackDuration
-###### sv_CurrentTrackMetaData
-###### sv_CurrentTrackURI
-###### sv_CurrentTransportActions
-###### sv_LastChange
-###### sv_NextAVTransportURI
-###### sv_NextAVTransportURIMetaData
-###### sv_NumberOfTracks
-###### sv_PlayBackStorageMedium
-###### sv_PossiblePlaybackStorageMedia
-###### sv_PossibleRecordStorageMedia
-###### sv_PossibleRecordQualityModes
-###### sv_RecordMediumWriteStatus
-###### sv_RecordStorageMedium
-###### sv_RelativeCounterPosition
-###### sv_RelativeTimePosition
-###### sv_TransportPlaySpeed
-###### sv_TransportState
-###### sv_TransportStatus
-###### sv_X_DLNA_RelativeBytePosition
-###### sv_X_DLNA_AbsoluteBytePosition
-###### sv_X_DLNA_CurrentTrackSize
+###### [[1.3 SonyDevice Class#sv_a_arg_type_seektarget|sv_A_ARG_TYPE_SeekTarget]]
+###### [[1.3 SonyDevice Class#sv_a_arg_typeinstanceid|sv_A_ARG_TYPEInstanceID]]
+###### [[1.3 SonyDevice Class#sv_absolutecounterposition|sv_AbsoluteCounterPosition]]
+###### [[1.3 SonyDevice Class#sv_absolutetimeposition|sv_AbsoluteTimePosition]]
+###### [[1.3 SonyDevice Class#sv_avtransporturi|sv_AVTransportURI]]
+###### [[1.3 SonyDevice Class#sv_currentplaymode|sv_CurrentPlayMode]]
+###### [[1.3 SonyDevice Class#sv_currentrecordqualitymode|sv_CurrentRecordQualityMode]]
+###### [[1.3 SonyDevice Class#sv_currenttrack|sv_CurrentTrack]]
+###### [[1.3 SonyDevice Class#sv_currenttrackposition|sv_CurrentTrackDuration]]
+###### [[1.3 SonyDevice Class#sv_currenttrackmetadata|sv_CurrentTrackMetaData]]
+###### [[1.3 SonyDevice Class#sv_currenttrackuri|sv_CurrentTrackURI]]
+###### [[1.3 SonyDevice Class#sv_currenttransportactions|sv_CurrentTransportActions]]
+###### [[1.3 SonyDevice Class#sv_lastchange|sv_LastChange]]
+###### [[1.3 SonyDevice Class#sv_nextavtransporturi|sv_NextAVTransportURI]]
+###### [[1.3 SonyDevice Class#sv_nextavtransportmetadata|sv_NextAVTransportURIMetaData]]
+###### [[1.3 SonyDevice Class#sv_numberoftracks|sv_NumberOfTracks]]
+###### [[1.3 SonyDevice Class#sv_playbackstoragemendium|sv_PlayBackStorageMedium]]
+###### [[1.3 SonyDevice Class#sv_possibleplaybackstoragemedia|sv_PossiblePlaybackStorageMedia]]
+###### [[1.3 SonyDevice Class#sv_possiblerecordstoragemedia|sv_PossibleRecordStorageMedia]]
+###### [[1.3 SonyDevice Class#sv_possiblerecordqualitymodes|sv_PossibleRecordQualityModes]]
+###### [[1.3 SonyDevice Class#sv_recordmediumwritestatus|sv_RecordMediumWriteStatus]]
+###### [[1.3 SonyDevice Class#sv_recordstoragemedium|sv_RecordStorageMedium]]
+###### [[1.3 SonyDevice Class#sv_relativecounterposition|sv_RelativeCounterPosition]]
+###### [[1.3 SonyDevice Class#sv_relativetimeposition|sv_RelativeTimePosition]]
+###### [[1.3 SonyDevice Class#sv_transportspeed|sv_TransportPlaySpeed]]
+###### [[1.3 SonyDevice Class#sv_transpotystate|sv_TransportState]]
+###### [[1.3 SonyDevice Class#sv_transportstatus|sv_TransportStatus]]
+###### [[1.3 SonyDevice Class#sv_x_dlna_relatibebyteposition|sv_X_DLNA_RelativeBytePosition]]
+###### [[1.3 SonyDevice Class#sv_x_dlna_absolutebyteposition|sv_X_DLNA_AbsoluteBytePosition]]
+###### [[1.3 SonyDevice Class#sv_x_dlna_currenttracksize|sv_X_DLNA_CurrentTrackSize]]
 #### ConnectionManager1
 ##### Properties
 ###### serviceType
