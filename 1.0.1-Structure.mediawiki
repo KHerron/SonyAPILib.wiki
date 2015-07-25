@@ -94,7 +94,7 @@ Namespace: SonyAPILib
 ###### [[1.3 SonyDevice Class#sv_transportspeed|sv_TransportPlaySpeed]]
 ###### [[1.3 SonyDevice Class#sv_transpotystate|sv_TransportState]]
 ###### [[1.3 SonyDevice Class#sv_transportstatus|sv_TransportStatus]]
-###### [[1.3 SonyDevice Class#sv_x_dlna_relatibebyteposition|sv_X_DLNA_RelativeBytePosition]]
+###### [[1.3 SonyDevice Class#sv_x_dlna_relativebyteposition|sv_X_DLNA_RelativeBytePosition]]
 ###### [[1.3 SonyDevice Class#sv_x_dlna_absolutebyteposition|sv_X_DLNA_AbsoluteBytePosition]]
 ###### [[1.3 SonyDevice Class#sv_x_dlna_currenttracksize|sv_X_DLNA_CurrentTrackSize]]
 #### ConnectionManager1
