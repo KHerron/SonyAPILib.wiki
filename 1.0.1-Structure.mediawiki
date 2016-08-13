@@ -50,7 +50,7 @@ Namespace: SonyAPILib
 #### [[1.3 SonyDevice Class#checkreg|CheckReg()]]
 #### [[1.3 SonyDevice Class#checkstatus|CheckStatus()]]
 #### [[1.3 SonyDevice Class#getdevicemac|GetDeviceMac()]]
-#### [[1.3 SonyDevice Class#getircccommandstringcommandname|GetIRCCcommandString(CommandName)]]
+#### [[1.3 SonyDevice Class#getcommandstringcommandname|GetCommandString(CommandName)]]
 #### [[1.3 SonyDevice Class#get_remote_command_list|GetRemoteCommandList()]]
 #### [[1.3 SonyDevice Class#getregostrationmode|GetRegistrationMode()]]
 #### [[1.3 SonyDevice Class#getservermac|GetServerMac()]]
