@@ -1,6 +1,6 @@
 # Welcome to the SonyAPILib Wiki!
 
-### **<span style="color: red">5.3 is under Construction. Wiki is undergoing Updates!</span>**
+### **5.3 is under Construction. Wiki is undergoing Updates!**
 
 ## SonyAPILib.dll v5.2  
 # Written by: Kirk Heron 2015
