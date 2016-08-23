@@ -2,8 +2,8 @@
 
 ### **5.3 is under Construction. Wiki is undergoing Updates!**
 
-## SonyAPILib.dll v5.2  
-# Written by: Kirk Heron 2015
+## SonyAPILib.dll v5.3  
+# Written by: Kirk Heron 2016
 
 This API Library provides Methods and Properties used to: Discover, Register and Control UPnP/DLNA devices equipped with a LAN or WiFi port. Even though this API was created to control **Sony** devices, it can also be used with ANY UPnP/DLNA device that is running one of the following services:
 
