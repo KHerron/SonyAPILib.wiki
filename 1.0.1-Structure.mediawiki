@@ -66,6 +66,7 @@ Namespace: SonyAPILib
 ###### [[1.3 SonyDevice Class#friendlyserviceidentifier|friendlyServiceIdentifier]]
 ###### [[1.3 SonyDevice Class#scpdurl|SCPDURL]]
 ###### [[1.3 SonyDevice Class#serviceid|serviceID]]
+##### [[1.3 SonyDevice Class#statevariables|State Variables]]  
 ###### [[1.3 SonyDevice Class#sv_a_arg_type_seekmode|sv_A_ARG_TYPE_SeekMode]]
 ###### [[1.3 SonyDevice Class#sv_a_arg_type_seektarget|sv_A_ARG_TYPE_SeekTarget]]
 ###### [[1.3 SonyDevice Class#sv_a_arg_typeinstanceid|sv_A_ARG_TYPEInstanceID]]
