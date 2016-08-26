@@ -60,6 +60,22 @@ Namespace: SonyAPILib
 ### [[1.3 SonyDevice Class#service classes properties|Service Classes]]
 #### [[1.3 SonyDevice Class#avtransport|AVTransport]]  
 ##### [[1.3 SonyDevice Class#methods|Methods]]  
+###### GetMediaInfo(Device)
+###### GetTransportInfo(Device)
+###### GetPosition(Device)
+###### GetDeviceCapabilities(Device)
+###### GetTransportSettings(Device)
+###### GetCurrentTransportActions(Device)
+###### Next(Device)
+###### Pause(Device)
+###### Play(Device)
+###### Previous(Device)
+###### SetAVTransportURI(Device, URI, MetaData)
+###### SetNextAVTransportURI(Device,URI,MetaData)
+###### SetPlayMode(Device, PlayMode)
+###### Stop(Device)
+###### GetOperationList(Device)
+###### ExecuteOperation(Device)
 ##### [[1.3 SonyDevice Class#properties-1|Properties]]  
 ###### [[1.3 SonyDevice Class#controlurl|ControlUrl]]  
 ###### [[1.3 SonyDevice Class#eventsuburl|EventSubUrl]]  
@@ -121,6 +137,8 @@ Namespace: SonyAPILib
 ###### RcsID
 #### [[1.3 SonyDevice Class#ircc|IRCC]]
 ##### Methods
+###### GetStatus(Device)
+###### SendIRCC(Device, CommandValue)
 ##### Properties
 ###### ServiceType
 ###### ServiceIdentifier
@@ -133,6 +151,14 @@ Namespace: SonyAPILib
 ###### LastChange
 #### Party
 ##### Methods
+###### Abort(Device)
+###### Entry(Device)
+###### Exit(Device)
+###### GetDeviceInfo(Device)
+###### GetState(Device)
+###### Invite(Device)
+###### Leave(Device)
+###### Start(Device)
 ##### Properties
 ###### ServiceType
 ###### ServiceIdentifier
@@ -152,60 +178,25 @@ Namespace: SonyAPILib
 ###### TransportPort
 ###### UuId
 #### RenderingControl
+##### Methods
+###### GetMute(Device)
+###### GetVolume(Device)
+###### ListPresets(Device)
+###### SelectPreset(Device, PresetName)
+###### SetMute(Device, BoolVal)
+###### SetVolume(Device, VolLevel)
 ##### Properties
-###### serviceType
-###### friendlyServiceIdentifier
-###### serviceID
-###### controlURL
-###### eventSubURL
-###### SCPDURL
-###### sv_LastChange
-###### sv_PresetNameList
-###### sv_Mute
-###### sv_Volume
-###### sv_Channel
-###### sv_InstanceID
-###### sv_PresetName
-## avtransport1
-### Methods
-#### GetMediaInfo(Device)
-#### GetTransportInfo(Device)
-#### GetPosition(Device)
-#### GetDeviceCapabilities(Device)
-#### GetTransportSettings(Device)
-#### GetCurrentTransportActions(Device)
-#### Next(Device)
-#### Pause(Device)
-#### Play(Device)
-#### Previous(Device)
-#### SetAVTransportURI(Device, URI, MetaData)
-#### SetNextAVTransportURI(Device,URI,MetaData)
-#### SetPlayMode(Device, PlayMode)
-#### Stop(Device)
-#### XGetOperationList(Device)
-#### XExecuteOperation(Device)
-## connectionmanager1
-### Methods
-#### 
-## ircc1
-### Methods
-#### XGetStatus(Device)
-#### XSendIRCC(Device, CommandValue)
-## party1
-### Methods
-#### XAbort(Device)
-#### XEntry(Device)
-#### XExit(Device)
-#### XGetDeviceInfo(Device)
-#### XGetState(Device)
-#### XInvite(Device)
-#### XLeave(Device)
-#### XStart(Device)
-## renderingcontrol1
-### Methods
-#### GetMute(Device)
-#### GetVolume(Device)
-#### ListPresets(Device)
-#### SelectPreset(Device, PresetName)
-#### SetMute(Device, BoolVal)
-#### SetVolume(Device, VolLevel)
+###### ServiceType
+###### ServiceIdentifier
+###### ServiceID
+###### ControlUrl
+###### EventSubUrl
+###### ScpdUrl
+##### State Variables
+###### LastChange
+###### PresetNameList
+###### Mute
+###### Volume
+###### Channel
+###### InstanceID
+###### PresetName
