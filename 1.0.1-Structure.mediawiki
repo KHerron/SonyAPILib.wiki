@@ -2,7 +2,7 @@
 
 Namespace: SonyAPILib
 
-# [[1. SonyAPILib Class|SonyAPILib Class]]
+# [[1. APILibrary Class|APILibrary Class]]
 ## [[1.1 Locate Class|Locate Class]]
 ### [[1.1 Locate Class#Methods|Methods]]
 #### [[1.1 Locate Class#locatedevices|LocateDevices()]]
@@ -200,3 +200,4 @@ Namespace: SonyAPILib
 ###### Channel
 ###### InstanceID
 ###### PresetName
+## [[1.4 EventServer Class|EventServer Class]]
