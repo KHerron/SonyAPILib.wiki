@@ -1,6 +1,6 @@
 # Welcome to the SonyAPILib Wiki!
 
-### **5.4 is now Release.**
+### **5.4 is now Released.**
 
 ## SonyAPILib.dll v5.4  
 # Written by: Kirk Heron 2017
